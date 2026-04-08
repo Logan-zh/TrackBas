@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TracBas v0.2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Archivo+Black&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">TracBas v0.2</p>
+          <h1>圖層編輯器</h1>
+          <p class="hero-copy">
+            上傳圖片、去白底、疊加模板素材、輸入文字與塗鴉，最後輸出為可分享的 PNG。
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="export-button" class="primary-button">匯出 PNG</button>
+          <button id="clear-button" class="ghost-button">清空畫布</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="panel controls-panel">
+          <section class="panel-section">
+            <div class="section-heading">
+              <h2>圖層素材</h2>
+              <span>新增影像與模板</span>
+            </div>
+
+            <label class="file-picker">
+              <span>上傳自訂圖層</span>
+              <input id="image-upload" type="file" accept="image/*" multiple />
+            </label>
+
+            <label class="checkbox-row">
+              <input id="remove-white-toggle" type="checkbox" checked />
+              <span>上傳時自動去除白色背景</span>
+            </label>
+
+            <label class="range-control" for="white-threshold">
+              <span>白底判定閾值</span>
+              <div>
+                <input id="white-threshold" type="range" min="210" max="255" value="238" />
+                <strong id="white-threshold-value">238</strong>
+              </div>
+            </label>
+          </section>
+
+          <section class="panel-section">
+            <div class="section-heading">
+              <h2>節慶模板</h2>
+              <span>點選即可加入畫布</span>
+            </div>
+            <div id="template-grid" class="template-grid"></div>
+          </section>
+
+          <section class="panel-section">
+            <div class="section-heading">
+              <h2>文字</h2>
+              <span>建立可拖曳文字圖層</span>
+            </div>
+
+            <input id="text-input" class="text-input" type="text" placeholder="輸入想放到畫布上的文字" />
+
+            <div class="control-row two-column">
+              <label>
+                <span>字體大小</span>
+                <input id="font-size" type="number" min="18" max="180" value="48" />
+              </label>
+              <label>
+                <span>文字顏色</span>
+                <input id="text-color" type="color" value="#c2410c" />
+              </label>
+            </div>
+
+            <button id="add-text-button" class="secondary-button">新增文字圖層</button>
+          </section>
+
+          <section class="panel-section">
+            <div class="section-heading">
+              <h2>塗鴉</h2>
+              <span>自由畫筆模式</span>
+            </div>
+
+            <label class="checkbox-row">
+              <input id="draw-toggle" type="checkbox" />
+              <span>啟用手繪模式</span>
+            </label>
+
+            <div class="control-row two-column">
+              <label>
+                <span>畫筆顏色</span>
+                <input id="brush-color" type="color" value="#0f172a" />
+              </label>
+              <label>
+                <span>畫筆粗細</span>
+                <input id="brush-size" type="range" min="1" max="30" value="6" />
+              </label>
+            </div>
+          </section>
+        </aside>
+
+        <section class="editor-area">
+          <div class="canvas-toolbar panel">
+            <div class="toolbar-group">
+              <button id="bring-forward-button" class="ghost-button">往上層</button>
+              <button id="send-backward-button" class="ghost-button">往下層</button>
+              <button id="delete-button" class="ghost-button danger-button">刪除選取</button>
+            </div>
+          </div>
+
+          <div class="canvas-frame panel">
+            <div class="canvas-scroll-area">
+              <canvas id="editor-canvas" width="960" height="540"></canvas>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel layers-panel">
+          <section class="panel-section">
+            <div class="section-heading section-heading-row">
+              <div>
+                <h2>圖層清單</h2>
+                <span>最上層顯示在最前面</span>
+              </div>
+              <button
+                id="toggle-layers-button"
+                class="ghost-button panel-toggle-button"
+                type="button"
+                aria-expanded="true"
+                aria-controls="layers-panel-content"
+              >
+                收合
+              </button>
+            </div>
+            <div id="layers-panel-content" class="layers-panel-content">
+              <div id="layer-list" class="layer-list"></div>
+            </div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/fabric@5.4.0/dist/fabric.min.js"></script>
+    <script src="/scripts/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="birthdayRing" x1="90" y1="80" x2="720" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <rect x="26" y="26" width="748" height="748" rx="70" stroke="url(#birthdayRing)" stroke-width="52"/>
+  <circle cx="144" cy="146" r="48" fill="#FDBA74"/>
+  <circle cx="654" cy="174" r="34" fill="#FB7185"/>
+  <circle cx="664" cy="618" r="46" fill="#FACC15"/>
+  <circle cx="176" cy="656" r="40" fill="#38BDF8"/>
+  <path d="M136 218C176 178 242 184 276 228" stroke="#EA580C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M554 150C596 120 646 124 684 158" stroke="#E11D48" stroke-width="16" stroke-linecap="round"/>
+  <path d="M542 644C586 676 634 674 676 638" stroke="#CA8A04" stroke-width="16" stroke-linecap="round"/>
+  <path d="M136 614C168 654 222 668 272 648" stroke="#0284C7" stroke-width="16" stroke-linecap="round"/>
+  <text x="400" y="126" text-anchor="middle" fill="#9A3412" font-size="62" font-family="Arial, sans-serif" font-weight="700">Happy Day</text>
+  <text x="400" y="708" text-anchor="middle" fill="#BE185D" font-size="44" font-family="Arial, sans-serif" font-weight="700">Party Frame</text>
+</svg>

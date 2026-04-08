@@ -1,0 +1,9 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="40" width="720" height="720" rx="80" stroke="#166534" stroke-width="42"/>
+  <path d="M110 688C176 602 244 560 334 552C450 542 544 588 688 700" stroke="#DC2626" stroke-width="22" stroke-linecap="round"/>
+  <path d="M130 126L156 178L214 186L172 228L182 286L130 258L78 286L88 228L46 186L104 178L130 126Z" fill="#FACC15"/>
+  <path d="M652 112L668 144L704 148L678 174L684 210L652 192L620 210L626 174L600 148L636 144L652 112Z" fill="#FACC15"/>
+  <path d="M152 560C192 500 262 468 334 468C420 468 492 506 554 570" stroke="#16A34A" stroke-width="18" stroke-linecap="round"/>
+  <path d="M400 120L428 174H488L440 208L458 264L400 228L342 264L360 208L312 174H372L400 120Z" fill="#FBBF24"/>
+  <text x="400" y="718" text-anchor="middle" fill="#166534" font-size="54" font-family="Arial, sans-serif" font-weight="700">Merry Christmas</text>
+</svg>

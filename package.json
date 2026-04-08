@@ -1,0 +1,19 @@
+{
+  "name": "tracbas",
+  "version": "0.1.0",
+  "description": "TracBas image editor powered by Node.js and Fabric.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "fabricjs",
+    "image-editor",
+    "nodejs"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
